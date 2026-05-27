@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Job Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="title">Job Application Portal</h1>
+
+  <h2 style="text-align:center;" >Available Job Positions</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Job Title</th>
+        <th>Department</th>
+        <th>Location</th>
+        <th>Salary</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="jobTable"></tbody>
+  </table>
+
+  <h2 style="text-align:center;">Manage Jobs</h2>
+
+  <div class="form-box">
+    <input type="text" id="title" placeholder="Job Title">
+    <input type="text" id="dept" placeholder="Department">
+    <input type="text" id="location" placeholder="Location">
+    <input type="number" id="salary" placeholder="Salary">
+    <button onclick="saveJob()">Save Job</button>
+  </div>
+
+  <script src="script1.js"></script>
+</body>
+</html>
